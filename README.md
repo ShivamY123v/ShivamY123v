@@ -28,17 +28,19 @@
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack  
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,numpy,pandas,sklearn,tensorflow,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,numpy,pandas,sklearn,tensorflow,git,github,vscode,html,css" />
 </p>
+
+
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🥔 Potato Disease Classification
+### 🥔 [Potato Disease Classification](https://github.com/ShivamY123v/Potato_disease_classification_using_deep_learning)
 
 🔹 CNN-based Deep Learning model
 🔹 Trained on PlantVillage dataset
@@ -47,11 +49,12 @@
 
 ---
 
-### 🏠 Real Estate Price Prediction
+### 🏠 [Real Estate Price Prediction](https://github.com/ShivamY123v/Real-Estate-Price-Prediction)
 
 🔹 ML Regression Model (R² > 0.80)
 🔹 Data Cleaning, EDA & Feature Engineering
 🔹 Compared multiple ML algorithms
+
 
 ---
 
@@ -72,11 +75,6 @@
 
 ---
 
-## 🏆 Achievements
-
-* 🥇 Smart India Hackathon 2025 (Pre-Qualifier)
-* 💼 Deloitte Data Analytics Job Simulation
-* 🤖 GenAI Powered Data Analytics Simulation
 
 ---
 
