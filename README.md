@@ -1,16 +1,119 @@
-## Hi there 👋
+<!-- 🔥 Typing Animation -->
 
-<!--
-**ShivamY123v/ShivamY123v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Shivam Yadav</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=4000&color=00F7FF&center=true&vCenter=true&width=600&lines=BTech+CSE+(AI%2FML)+Student;Data+Science+%26+ML+Enthusiast;Deep+Learning+Explorer;Building+Real+World+AI+Projects;Future+AI+Engineer+🚀" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<!-- 🔥 Profile Views + Badges -->
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ShivamY123v&label=Profile%20Views&color=blueviolet&style=flat" />
+  <img src="https://img.shields.io/github/followers/ShivamY123v?label=Followers&style=social" />
+  <img src="https://img.shields.io/github/stars/ShivamY123v?label=Stars&style=social" />
+</p>
+
+---
+
+## 🚀 About Me
+
+* 🎓 B.Tech CSE (AI & ML) @ GCET
+* 🤖 Passionate about Machine Learning, Deep Learning & AI
+* 📊 Strong in Data Analysis, EDA & Model Building
+* 🧠 Love solving real-world problems using AI
+* 🚀 Currently working on **UPI Fraud Detection System**
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,numpy,pandas,sklearn,tensorflow,git,github,vscode" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🥔 Potato Disease Classification
+
+🔹 CNN-based Deep Learning model
+🔹 Trained on PlantVillage dataset
+🔹 Flask web app for real-time prediction
+🔹 Confidence score output
+
+---
+
+### 🏠 Real Estate Price Prediction
+
+🔹 ML Regression Model (R² > 0.80)
+🔹 Data Cleaning, EDA & Feature Engineering
+🔹 Compared multiple ML algorithms
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ShivamY123v&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShivamY123v&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 📈 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ShivamY123v&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+## 🏆 Achievements
+
+* 🥇 Smart India Hackathon 2025 (Pre-Qualifier)
+* 💼 Deloitte Data Analytics Job Simulation
+* 🤖 GenAI Powered Data Analytics Simulation
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shivam-yadav847/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:shivamyadav8471010@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ShivamY123v">
+    <img src="https://skillicons.dev/icons?i=github" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://leetcode.com/u/shivam_y123v/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" height="40" />
+  </a>
+</p>
+
+---
+
+## 🧠 Current Focus
+
+🚀 Building scalable AI systems
+📊 Improving ML model performance
+🌍 Solving real-world problems with data
+
+---
+
+## 🔥 Quote
+
+> “Consistency beats talent when talent doesn’t work hard.”
+
+---
+
+⭐ **If you like my work, consider giving a star ⭐ to my repositories!**
